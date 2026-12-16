@@ -1,0 +1,667 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="210mm"
+   height="297mm"
+   viewBox="0 0 210 297"
+   version="1.1"
+   id="svg142"
+   sodipodi:docname="template_techdraw_a4_parametrico.svg"
+   inkscape:version="1.4.2 (ebf0e940d0, 2025-05-08)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns:freecad="http://www.freecadweb.org/wiki/index.php?title=Svg_Namespace">
+  <sodipodi:namedview
+     id="namedview142"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="mm"
+     inkscape:zoom="1.6163295"
+     inkscape:cx="404.31113"
+     inkscape:cy="844.19668"
+     inkscape:window-width="1866"
+     inkscape:window-height="1118"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="TitleBlock" />
+  <defs
+     id="defs1">
+    <style
+       type="text/css"
+       id="style1">
+      .border-outer { fill: none; stroke: #000000; stroke-width: 0.35; }
+      .border-inner { fill: none; stroke: #000000; stroke-width: 0.70; }
+      .line-thick   { fill: none; stroke: #000000; stroke-width: 0.50; }
+      .line-med     { fill: none; stroke: #000000; stroke-width: 0.35; }
+      .line-thin    { fill: none; stroke: #000000; stroke-width: 0.25; }
+      .center-line  { fill: none; stroke: #000000; stroke-width: 0.20; stroke-dasharray: 2, 1, 0.5, 1; }
+      .txt-zone     { font-family: 'Liberation Sans', Arial, sans-serif; font-size: 3.5px; fill: #000000; text-anchor: middle; }
+      .txt-hdr      { font-family: 'Liberation Sans', Arial, sans-serif; font-size: 3.6px; font-weight: bold; fill: #000000; text-anchor: middle; }
+      .txt-sec      { font-family: 'Liberation Sans', Arial, sans-serif; font-size: 3.2px; font-weight: bold; fill: #000000; text-anchor: start; }
+      .txt-note     { font-family: 'Liberation Sans', Arial, sans-serif; font-size: 2.8px; fill: #000000; text-anchor: start; }
+      .txt-tbl-h    { font-family: 'Liberation Sans', Arial, sans-serif; font-size: 2.9px; font-weight: bold; fill: #000000; text-anchor: middle; }
+      .txt-tbl-c    { font-family: 'Liberation Sans', Arial, sans-serif; font-size: 2.8px; fill: #000000; text-anchor: middle; }
+      .txt-tbl-l    { font-family: 'Liberation Sans', Arial, sans-serif; font-size: 2.8px; fill: #000000; text-anchor: start; }
+      .txt-lbl      { font-family: 'Liberation Sans', Arial, sans-serif; font-size: 2.6px; font-weight: bold; fill: #000000; text-anchor: start; }
+      .txt-val      { font-family: 'Liberation Sans', Arial, sans-serif; font-size: 2.8px; fill: #000000; text-anchor: start; }
+      .txt-tiny     { font-family: 'Liberation Sans', Arial, sans-serif; font-size: 2.0px; fill: #000000; text-anchor: middle; }
+    </style>
+  </defs>
+  <!-- ==================== MOLDURA E ZONAS (ISO 5457 / NBR 16752) ==================== -->
+  <g
+     id="DrawingBorder">
+    <!-- Borda externa do papel / margem de zona -->
+    <rect
+       x="14.976064"
+       y="4.995584"
+       width="190.02837"
+       height="287.00885"
+       class="border-outer"
+       id="rect1" />
+    <!-- Borda interna da área útil (margem esquerda 20mm, demais 10mm) -->
+    <rect
+       x="20"
+       y="10"
+       width="180"
+       height="277"
+       class="border-inner"
+       id="rect2" />
+    <!-- Divisões horizontais das zonas (Topo: y=5..10 | Base: y=287..292) -->
+    <!-- Largura útil = 180mm -> 4 colunas de 45mm (x=20, 65, 110, 155, 200) -->
+    <line
+       x1="65"
+       y1="5"
+       x2="65"
+       y2="10"
+       class="line-med"
+       id="line2" />
+    <line
+       x1="110"
+       y1="5"
+       x2="110"
+       y2="10"
+       class="line-med"
+       id="line3" />
+    <line
+       x1="155"
+       y1="5"
+       x2="155"
+       y2="10"
+       class="line-med"
+       id="line4" />
+    <line
+       x1="65"
+       y1="287"
+       x2="65"
+       y2="292"
+       class="line-med"
+       id="line5" />
+    <line
+       x1="110"
+       y1="287"
+       x2="110"
+       y2="292"
+       class="line-med"
+       id="line6" />
+    <line
+       x1="155"
+       y1="287"
+       x2="155"
+       y2="292"
+       class="line-med"
+       id="line7" />
+    <!-- Marcas de centro superior e inferior -->
+    <line
+       x1="110"
+       y1="5"
+       x2="110"
+       y2="13"
+       class="line-thick"
+       id="line8" />
+    <line
+       x1="110"
+       y1="284"
+       x2="110"
+       y2="292"
+       class="line-thick"
+       id="line9" />
+    <!-- Numeração das zonas (4, 2, 3, 1 conforme imagem) -->
+    <text
+       x="42.5"
+       y="8.7"
+       class="txt-zone"
+       id="text9">4</text>
+    <text
+       x="87.5"
+       y="8.7"
+       class="txt-zone"
+       id="text10">2</text>
+    <text
+       x="132.5"
+       y="8.7"
+       class="txt-zone"
+       id="text11">3</text>
+    <text
+       x="177.5"
+       y="8.7"
+       class="txt-zone"
+       id="text12">1</text>
+    <text
+       x="42.5"
+       y="290.8"
+       class="txt-zone"
+       id="text13">4</text>
+    <text
+       x="87.5"
+       y="290.8"
+       class="txt-zone"
+       id="text14">2</text>
+    <text
+       x="132.5"
+       y="290.8"
+       class="txt-zone"
+       id="text15">3</text>
+    <text
+       x="177.5"
+       y="290.8"
+       class="txt-zone"
+       id="text16">1</text>
+    <!-- Divisões verticais das zonas (Esquerda: x=5..20 | Direita: x=200..205) -->
+    <!-- Altura útil = 277mm -> 6 linhas A..F (~46.17mm cada: y=10, 56.2, 102.3, 148.5, 194.7, 240.8, 287) -->
+    <line
+       x1="14.960326"
+       y1="56.200001"
+       x2="20"
+       y2="56.200001"
+       class="line-med"
+       id="line16" />
+    <line
+       x1="15.073258"
+       y1="102.3"
+       x2="20"
+       y2="102.3"
+       class="line-med"
+       id="line17" />
+    <line
+       x1="5"
+       y1="148.5"
+       x2="20"
+       y2="148.5"
+       class="line-med"
+       id="line18" />
+    <line
+       x1="15.076045"
+       y1="194.7"
+       x2="20"
+       y2="194.7"
+       class="line-med"
+       id="line19" />
+    <line
+       x1="14.927774"
+       y1="240.8"
+       x2="20"
+       y2="240.8"
+       class="line-med"
+       id="line20" />
+    <line
+       x1="200"
+       y1="56.2"
+       x2="205"
+       y2="56.2"
+       class="line-med"
+       id="line21" />
+    <line
+       x1="200"
+       y1="102.3"
+       x2="205"
+       y2="102.3"
+       class="line-med"
+       id="line22" />
+    <line
+       x1="200"
+       y1="148.5"
+       x2="205"
+       y2="148.5"
+       class="line-med"
+       id="line23" />
+    <line
+       x1="200"
+       y1="194.7"
+       x2="205"
+       y2="194.7"
+       class="line-med"
+       id="line24" />
+    <line
+       x1="200"
+       y1="240.8"
+       x2="205"
+       y2="240.8"
+       class="line-med"
+       id="line25" />
+    <!-- Marcas de centro esquerda e direita -->
+    <line
+       x1="5"
+       y1="148.5"
+       x2="23"
+       y2="148.5"
+       class="line-thick"
+       id="line26"
+       inkscape:label="line26" />
+    <line
+       x1="197"
+       y1="148.5"
+       x2="205"
+       y2="148.5"
+       class="line-thick"
+       id="line27" />
+    <!-- Letras das zonas A..F -->
+    <text
+       x="17.51297"
+       y="34.299999"
+       class="txt-zone"
+       id="text27">A</text>
+    <text
+       x="17.4617"
+       y="80.5"
+       class="txt-zone"
+       id="text28">B</text>
+    <text
+       x="17.490753"
+       y="126.6"
+       class="txt-zone"
+       id="text29">C</text>
+    <text
+       x="17.453156"
+       y="172.8"
+       class="txt-zone"
+       id="text30">D</text>
+    <text
+       x="17.444611"
+       y="219"
+       class="txt-zone"
+       id="text31">E</text>
+    <text
+       x="17.439484"
+       y="265.10001"
+       class="txt-zone"
+       id="text32">F</text>
+    <text
+       x="202.5"
+       y="34.3"
+       class="txt-zone"
+       id="text33">A</text>
+    <text
+       x="202.5"
+       y="80.5"
+       class="txt-zone"
+       id="text34">B</text>
+    <text
+       x="202.5"
+       y="126.6"
+       class="txt-zone"
+       id="text35">C</text>
+    <text
+       x="202.5"
+       y="172.8"
+       class="txt-zone"
+       id="text36">D</text>
+    <text
+       x="202.5"
+       y="219.0"
+       class="txt-zone"
+       id="text37">E</text>
+    <text
+       x="202.5"
+       y="265.1"
+       class="txt-zone"
+       id="text38">F</text>
+  </g>
+  <!-- ==================== ÁREA DE VISTAS E VARIANTES ==================== -->
+  <!-- Espaço superior (y=10 até y=132) deixado limpo para inserção das Views do TechDraw -->
+  <!-- ==================== NOTAS GERAIS (y=183 até y=207) ==================== -->
+  <g
+     id="GeneralNotes"
+     transform="translate(0,50.800026)">
+    <line
+       x1="20"
+       y1="207"
+       x2="200"
+       y2="207"
+       class="line-thick"
+       id="line44" />
+  </g>
+  <!-- ==================== TABELA ÚNICA DE VARIÁVEIS (y=207 até y=258) ==================== -->
+  <!-- Cabeçalho título da tabela: y=207..213 (6mm) -->
+  <!-- Cabeçalho colunas: y=213..217.5 (4.5mm) -->
+  <!-- 9 linhas de dados: y=217.5..258 (4.5mm cada = 40.5mm) -->
+  <!-- Colunas: SÍMBOLO (x=20..44, w=24) | DESCRIÇÃO (x=44..110, w=66) | VERSÃO A (x=110..140, w=30) | VERSÃO B (x=140..170, w=30) | VERSÃO C (x=170..200, w=30) -->
+  <!-- ==================== LEGENDA / CARIMBO TÉCNICO (y=258 até y=287, h=29mm) ==================== -->
+  <!-- 4 linhas horizontais de 7.25mm: y=258, 265.25, 272.5, 279.75, 287 -->
+  <g
+     id="TitleBlock">
+    <!-- Linhas horizontais principais -->
+    <line
+       x1="20.343737"
+       y1="265.25"
+       x2="200"
+       y2="265.25"
+       class="line-med"
+       id="line108" />
+    <line
+       x1="20"
+       y1="272.50"
+       x2="200"
+       y2="272.50"
+       class="line-med"
+       id="line109" />
+    <line
+       x1="20"
+       y1="279.75"
+       x2="165"
+       y2="279.75"
+       class="line-med"
+       id="line110" />
+    <!-- Divisórias verticais da legenda -->
+    <!-- Linha 1 (y=258..265.25): x=110 -->
+    <line
+       x1="110"
+       y1="258.00"
+       x2="110"
+       y2="265.25"
+       class="line-med"
+       id="line111" />
+    <!-- Linha 2 (y=265.25..272.50): x=110 e x=165 -->
+    <line
+       x1="110"
+       y1="265.25"
+       x2="110"
+       y2="272.50"
+       class="line-med"
+       id="line112" />
+    <line
+       x1="165"
+       y1="265.25"
+       x2="165"
+       y2="272.50"
+       class="line-med"
+       id="line113" />
+    <!-- Linhas 3 e 4 (y=272.50..287): x=65, x=110, x=144, x=165 -->
+    <line
+       x1="65"
+       y1="265.27289"
+       x2="65"
+       y2="287"
+       class="line-med"
+       id="line114" />
+    <line
+       x1="110"
+       y1="272.50"
+       x2="110"
+       y2="287.00"
+       class="line-med"
+       id="line115" />
+    <line
+       x1="146.78998"
+       y1="272.46552"
+       x2="146.78998"
+       y2="286.97321"
+       class="line-med"
+       id="line116" />
+    <line
+       x1="125.92488"
+       y1="272.52078"
+       x2="125.92488"
+       y2="279.81918"
+       class="line-med"
+       id="line116-2"
+       style="fill:none;stroke:#000000;stroke-width:0.351167" />
+    <line
+       x1="165"
+       y1="272.50"
+       x2="165"
+       y2="287.00"
+       class="line-med"
+       id="line117" />
+    <!-- Linha 1: TÍTULO | Nº DO DESENHO -->
+    <text
+       x="21.499985"
+       y="262.70001"
+       class="txt-lbl"
+       id="text117">TITLE:</text>
+    <text
+       x="30.354153"
+       y="262.70001"
+       class="txt-val"
+       freecad:editable="TITLE"
+       id="text118"><tspan
+         id="tspan117">Name of Prototype</tspan></text>
+    <text
+       x="111.5"
+       y="262.70001"
+       class="txt-lbl"
+       id="text119">MATERIAL:</text>
+    <text
+       x="126.35709"
+       y="262.75458"
+       class="txt-val"
+       freecad:editable="DRAWING_NUMBER"
+       id="text120"><tspan
+         id="tspan119">PETG (FDM 3D Printed)</tspan></text>
+    <!-- Linha 2: PADRÃO DE TOLERÂNCIAS | MATERIAL | ESCALA -->
+    <text
+       x="111.45834"
+       y="269.89999"
+       class="txt-lbl"
+       id="text121">TOLERANCE:</text>
+    <text
+       x="66.562424"
+       y="270.27524"
+       class="txt-lbl"
+       id="text123">DEPT:</text>
+    <text
+       x="148.16357"
+       y="277.18668"
+       class="txt-lbl"
+       id="text123-9"
+       style="font-weight:bold;font-size:2.6px;font-family:'Liberation Sans', Arial, sans-serif;text-anchor:start;fill:#000000">UNIT:</text>
+    <text
+       x="118.41856"
+       y="277.16913"
+       class="txt-val"
+       freecad:editable="MATERIAL"
+       id="text124"><tspan
+         id="tspan123">v1.0</tspan></text>
+    <text
+       x="155.63901"
+       y="277.233"
+       class="txt-val"
+       freecad:editable="UNIT"
+       id="text124-6"
+       style="font-size:2.8px;font-family:'Liberation Sans', Arial, sans-serif;text-anchor:start;fill:#000000"><tspan
+         id="tspan123-0">mm</tspan></text>
+    <text
+       x="166.5"
+       y="269.89999"
+       class="txt-lbl"
+       id="text125">SCALE:</text>
+    <text
+       x="176.88336"
+       y="269.89999"
+       class="txt-val"
+       freecad:editable="SCALE"
+       id="text126"><tspan
+         id="tspan125">1:1 (A4) / NTS</tspan></text>
+    <!-- Linha 3: AUTOR | APROVADOR | DEPT. -->
+    <text
+       x="21.5"
+       y="277.20001"
+       class="txt-lbl"
+       id="text127">OWNER:</text>
+    <text
+       x="32.949688"
+       y="277.26758"
+       class="txt-val"
+       freecad:editable="OWNER"
+       id="text128"><tspan
+         id="tspan127">Institution or Author</tspan></text>
+    <text
+       x="21.136858"
+       y="284.10312"
+       class="txt-lbl"
+       id="text129">APPROVER:</text>
+    <text
+       x="37.209049"
+       y="284.1799"
+       class="txt-val"
+       freecad:editable="APPROVER"
+       id="text130"><tspan
+         id="tspan129">Approver Name</tspan></text>
+    <text
+       x="111.5"
+       y="277.20001"
+       class="txt-lbl"
+       id="text131">VER:</text>
+    <text
+       x="74.854988"
+       y="270.34625"
+       class="txt-val"
+       freecad:editable="DEPT"
+       id="text132"><tspan
+         id="tspan131">Departament</tspan></text>
+    <!-- Linha 4: LINGUAGEM | STATUS | DATA | FOLHA -->
+    <text
+       x="127.28011"
+       y="277.21069"
+       class="txt-lbl"
+       id="text133">LANG:</text>
+    <text
+       x="136.19336"
+       y="277.21606"
+       class="txt-val"
+       freecad:editable="LANG"
+       id="text134"><tspan
+         id="tspan133">EN</tspan></text>
+    <text
+       x="66.5"
+       y="276.99155"
+       class="txt-lbl"
+       id="text135">STATUS:</text>
+    <text
+       x="78.5"
+       y="276.99155"
+       class="txt-val"
+       freecad:editable="STATUS"
+       id="text136"><tspan
+         id="tspan135">Experimental</tspan></text>
+    <text
+       x="66.486687"
+       y="284.2529"
+       class="txt-lbl"
+       id="text135-2"
+       style="font-weight:bold;font-size:2.6px;font-family:'Liberation Sans', Arial, sans-serif;text-anchor:start;fill:#000000">DOC. TYPE:</text>
+    <text
+       x="81.66169"
+       y="284.2529"
+       class="txt-val"
+       freecad:editable="DOC_TYPE"
+       id="text136-3"
+       style="font-size:2.8px;font-family:'Liberation Sans', Arial, sans-serif;text-anchor:start;fill:#000000"><tspan
+         id="tspan135-7">Component Drawing</tspan></text>
+    <text
+       x="111.5"
+       y="284.39999"
+       class="txt-lbl"
+       id="text137">DATE:</text>
+    <text
+       x="120"
+       y="284.39999"
+       class="txt-val"
+       freecad:editable="DATE"
+       id="text138"><tspan
+         id="tspan137">2026-12-16</tspan></text>
+    <text
+       x="148.1458"
+       y="284.39999"
+       class="txt-lbl"
+       id="text139">SHEET:</text>
+    <text
+       x="158.33272"
+       y="284.46259"
+       class="txt-val"
+       freecad:editable="SHEET"
+       id="text140"><tspan
+         id="tspan139">1/1</tspan></text>
+    <!-- Símbolo de Projeção Ortogonal (1º Diedro - ISO / ABNT) no canto inferior direito (x=165..200, y=272.5..287) -->
+    <g
+       id="FirstAngleProjectionSymbol"
+       transform="translate(0.7169146)">
+      <!-- Tronco de cone à esquerda (x=171..179, cy=278.5) -->
+      <polygon
+         points="179,274.6 179,282.4 171,280.8 171,276.2 "
+         class="line-med"
+         id="polygon140" />
+      <!-- Círculos concêntricos à direita (cx=187, cy=278.5) -->
+      <circle
+         cx="187"
+         cy="278.5"
+         r="3.9000001"
+         class="line-med"
+         id="circle140" />
+      <circle
+         cx="187"
+         cy="278.5"
+         r="2.3"
+         class="line-med"
+         id="circle141" />
+      <!-- Linhas de centro -->
+      <line
+         x1="169.5"
+         y1="278.5"
+         x2="192.5"
+         y2="278.5"
+         class="center-line"
+         id="line141" />
+      <line
+         x1="187"
+         y1="273.5"
+         x2="187"
+         y2="283.5"
+         class="center-line"
+         id="line142" />
+      <!-- Norma -->
+      <text
+         x="182.5"
+         y="285.79999"
+         class="txt-tiny"
+         id="text142">ABNT NBR 16752 / ISO 5457</text>
+    </g>
+    <text
+       x="128.8503"
+       y="269.93201"
+       class="txt-val"
+       freecad:editable="TOLERANCE"
+       id="text143"><tspan
+         id="tspan142">ISO 2768-mK / ISO 13715</tspan></text>
+    <text
+       x="21.589169"
+       y="269.91052"
+       class="txt-lbl"
+       id="text127-9"
+       style="font-weight:bold;font-size:2.6px;font-family:'Liberation Sans', Arial, sans-serif;text-anchor:start;fill:#000000">AUTHOR:</text>
+    <text
+       x="34.538078"
+       y="269.97809"
+       class="txt-val"
+       freecad:editable="AUTHOR"
+       id="text128-7"
+       style="font-size:2.8px;font-family:'Liberation Sans', Arial, sans-serif;text-anchor:start;fill:#000000"><tspan
+         id="tspan127-3">Author Name</tspan></text>
+  </g>
+</svg>
